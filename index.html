@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UI Kit - Gestión de Incidentes</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>🛠️ UI Kit: Gestión de Incidentes</h1>
+        <p class="subtitle">MONSERRATE IBARRA CINDY YIMABEL.</p>
+
+        <h2 class="section-title">1. Alertas de Sistema</h2>
+        <div class="alert alert-danger">
+            <strong>Crítico:</strong> Se detectó una caída en el servidor principal.
+        </div>
+        <div class="alert alert-warning">
+            <strong>Advertencia:</strong> El uso de memoria RAM supera el 90%.
+        </div>
+        <div class="alert alert-success">
+            <strong>Éxito:</strong> El ticket #123 ha sido cerrado con éxito.
+        </div>
+
+        <h2 class="section-title">2. Botones de Acción</h2>
+        <div class="flex-group">
+            <button class="btn btn-primary">Reportar Incidente</button>
+            <button class="btn btn-danger">Escalar Alerta</button>
+            <button class="btn btn-success">Resolver Ticket</button>
+        </div>
+
+        <h2 class="section-title">3. Formulario de Registro</h2>
+        <div class="form-container">
+            <div class="form-group">
+                <label class="form-label" for="titulo">Título del Incidente</label>
+                <input type="text" id="titulo" class="form-control" placeholder="Ej. Error 500 en pasarela de pago">
+            </div>
+            <div class="form-group">
+                <label class="form-label" for="severidad">Severidad</label>
+                <select id="severidad" class="form-control">
+                    <option value="baja">Baja</option>
+                    <option value="media">Media</option>
+                    <option value="alta">Alta / Crítica</option>
+                </select>
+            </div>
+        </div>
+
+        <h2 class="section-title">4. Tarjetas de Incidentes</h2>
+        <div class="grid-layout">
+            
+            <div class="card incident-critical">
+                <div class="card-meta">INC-001 • Alta Prioridad</div>
+                <h3 class="card-title">Fallo en API de autenticación</h3>
+                <p>Los usuarios no pueden iniciar sesión en la plataforma.</p>
+            </div>
+
+            <div class="card incident-warning">
+                <div class="card-meta">INC-002 • Media Prioridad</div>
+                <h3 class="card-title">Lentitud en Base de Datos</h3>
+                <p>Las consultas de reportes toman más de 10 segundos.</p>
+            </div>
+
+            <div class="card incident-resolved">
+                <div class="card-meta">INC-003 • Resuelto</div>
+                <h3 class="card-title">Renovación de SSL</h3>
+                <p>Certificado de seguridad actualizado correctamente.</p>
+            </div>
+
+        </div>
+    </div>
+
+</body>
+</html>
